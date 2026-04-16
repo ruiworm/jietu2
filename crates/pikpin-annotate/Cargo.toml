@@ -1,0 +1,11 @@
+[package]
+name = "pikpin-annotate"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pikpin-core = { workspace = true }
+serde = { workspace = true }
+image = { workspace = true }
+imageproc = { workspace = true }

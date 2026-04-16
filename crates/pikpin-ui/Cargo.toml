@@ -1,0 +1,13 @@
+[package]
+name = "pikpin-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pikpin-core = { workspace = true }
+pikpin-annotate = { workspace = true }
+eframe = { workspace = true }
+egui = { workspace = true }
+image = { workspace = true }
+tracing = { workspace = true }

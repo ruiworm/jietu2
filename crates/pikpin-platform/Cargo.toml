@@ -1,0 +1,16 @@
+[package]
+name = "pikpin-platform"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+pikpin-core = { workspace = true }
+raw-window-handle = { workspace = true }
+tracing = { workspace = true }
+
+[target.'cfg(windows)'.dependencies]
+windows = { workspace = true }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = { workspace = true }
